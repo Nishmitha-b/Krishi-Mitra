@@ -1,11 +1,31 @@
+# Python
 __pycache__/
-*.pyc
+*.py[cod]
 *.pyo
 *.pyd
-env/
+*.sqlite3
+
+# Environment
+.env
 venv/
-users.json
-*.csv
-*.log
-*.db
+env/
 *.env
+
+# Data (optional: if you want datasets local only)
+data/*.csv
+
+# Logs
+*.log
+
+# Mac/Windows
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Profile photos uploaded by users
+static/profile_photos/*
